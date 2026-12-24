@@ -5,8 +5,6 @@
 Machine Learning for Spot Prices Command-Line Tool and Jupyter Notebook.  This material is covered in [Chapter 9 of Pragmatic AI](https://amzn.to/2LFLVEg)
 
 ## Pragmatic AI Labs
-![alt text](https://paiml.com/images/logo_with_slogan_white_background.png)
-
 You can continue learning about these topics by:
 
 *   Buying a copy of [Pragmatic AI: An Introduction to Cloud-Based Machine Learning](https://amzn.to/2LFLVEg)
